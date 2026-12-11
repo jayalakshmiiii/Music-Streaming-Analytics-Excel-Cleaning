@@ -10,7 +10,7 @@ It is a music streaming dataset with **53,910 rows** across **6 tables** from **
 - **`dim_device` :** Device type, operating system, and app version.
 - **`dim_geo` :** Country, region, and city.
 
-##Excel Cleaning
+## Excel Cleaning
 - Brought all 6 CSV files into Excel using Power Query and put each one on its own sheet.
 - Fixed column types (numbers as whole numbers, dates as dates, text as text) and cleaned up extra spaces in text columns.
 - Checked `listen_seconds` against song length (`duration_sec`) and added `listen_duration_status` to mark the rows that went slightly over song length as `"Over duration"` (and the rest as `"Normal"`), then removed the extra `duration_sec` column.
